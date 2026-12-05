@@ -8,7 +8,7 @@ AWS EC2 instance to host a company portal and sample business data. Configure th
 
 | Configuration | Value |
 |---|---|
-| Instance Name | DR-Primary-RHEL |
+| Instance Name | Primary |
 | Region | Mumbai (ap-south-1) |
 | Instance Type | t3.micro |
 | Operating System | RHEL 10.2 |
