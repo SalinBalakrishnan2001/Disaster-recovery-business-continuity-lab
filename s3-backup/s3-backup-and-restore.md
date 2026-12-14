@@ -258,7 +258,7 @@ cp /tmp/dr-restore-test/website/index.html /tmp/index-test.html
 Added a test comment to the temporary copy:
 
 ```bash
-echo "<!-- DR versioning test: modified copy -->" >> /tmp/index-test.html
+echo "<-- versioning test: modified copy -->" >> /tmp/index-test.html
 ```
 
 Uploaded the modified copy using the same S3 object key:
