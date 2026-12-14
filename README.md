@@ -68,6 +68,20 @@ Additional services may be introduced as the project progresses.
 - Created sample business data.
 - Verified Apache access logs.
 
+### Phase 4 – S3 Backup and Recovery
+- Created a private S3 bucket in the Mumbai region.
+- Enabled S3 Versioning and server-side encryption (SSE-S3).
+- Configured S3 access through an EC2 IAM role.
+- Installed AWS CLI Version 2 on the RHEL 10 server.
+- Verified IAM-based authentication from EC2.
+- Created an organized S3 backup structure.
+- Backed up Apache website files to S3.
+- Backed up business configuration and customer data to S3.
+- Verified uploaded backup objects.
+- Tested website and business data restoration.
+- Tested S3 Versioning by uploading a modified file.
+- Successfully recovered the original file version.
+
 ## Repository Structure
 
 The repository will be organized into the following sections as the project develops:
