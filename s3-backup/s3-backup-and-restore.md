@@ -110,7 +110,7 @@ aws-cli/2.43.5
 
 ## IAM Authentication Verification
 
-Verified that the EC2 instance could authenticate through its attached IAM role.
+Verified that the EC2 instance could authenticate through it attached IAM role.
 
 ```bash
 aws sts get-caller-identity
